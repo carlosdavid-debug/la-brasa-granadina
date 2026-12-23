@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Brasa Granadina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LA BRASA</div>
+        <div class="enlaces">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#carta">Carta</a>
+            <a href="#reservas">Reservas</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <h1>La Brasa Granadina</h1>
+        <p>El auténtico sabor de la brasa</p>
+        <a href="#carta" class="boton">Ver nuestra carta</a>
+    </header>
+
+    <section id="nosotros">
+        <h2>Bienvenidos a nuestro restaurante</h2>
+        <p>Disfruta de las mejores carnes a la brasa
+        y de nuestra cocina tradicional en Granada.</p>
+    </section>
+
+    <section id="carta">
+        <h2>Nuestra carta</h2>
+        <p class="subtitulo">Descubre nuestras especialidades</p>
+
+        <div class="platos">
+
+            <article class="plato">
+                <img src="imagenes/entrecot.jpg" alt="Entrecot a la brasa" loading="lazy">
+                <div class="informacion">
+                    <h3>Entrecot a la brasa</h3>
+                    <p>Carne seleccionada cocinada al carbón.</p>
+                    <span class="precio">19,90 €</span>
+                </div>
+            </article>
+
+            <article class="plato">
+                <img src="imagenes/secreto.jpg" alt="Secreto ibérico" loading="lazy">
+                <div class="informacion">
+                    <h3>Secreto ibérico</h3>
+                    <p>Jugoso y con todo el sabor de la brasa.</p>
+                    <span class="precio">16,50 €</span>
+                </div>
+            </article>
+
+            <article class="plato">
+                <img src="imagenes/croquetas.jpg" alt="Croquetas caseras" loading="lazy">
+                <div class="informacion">
+                    <h3>Croquetas caseras</h3>
+                    <p>Crujientes por fuera y cremosas por dentro.</p>
+                    <span class="precio">8,50 €</span>
+                </div>
+            </article>
+
+            <article class="plato">
+                <img src="imagenes/tarta.jpg" alt="Tarta de queso" loading="lazy">
+                <div class="informacion">
+                    <h3>Tarta de queso</h3>
+                    <p>Nuestro postre casero más cremoso.</p>
+                    <span class="precio">5,50 €</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    
+<section id="reservas">
+    <h2>Reserva tu mesa</h2>
+    <p>Disfruta de una experiencia gastronómica única.</p>
+
+    <form id="formulario-reserva">
+
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" required>
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" required>
+
+        <label for="fecha">Fecha</label>
+        <input type="date" id="fecha" required>
+
+        <label for="hora">Hora</label>
+        <input type="time" id="hora" required>
+
+        <label for="personas">Número de personas</label>
+        <select id="personas" required>
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">4 personas</option>
+            <option value="5">5 personas</option>
+            <option value="6">6 personas</option>
+            <option value="7">7 personas</option>
+            <option value="8">8 personas</option>
+        </select>
+
+        <button type="submit" class="boton">
+            Solicitar reserva
+        </button>
+
+        <p id="mensaje-reserva" role="status"></p>
+
+    </form>
+</section>
+
+<section id="contacto">
+    <h2>Visítanos</h2>
+    <p>Granada, España</p>
+    <p>Horario de ejemplo: 13:00 a 23:30</p>
+    <p>Ubicación orientativa de nuestra web de demostración.</p>
+
+    <div class="mapa">
+        <iframe
+            src="https://maps.google.com/maps?q=Granada,España&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            title="Mapa de Granada"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+
+    <footer>
+        <p>La Brasa Granadina | Granada, España</p>
+    </footer>
+
+   
+
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/?text=Hola%2C%20me%20gustaria%20reservar%20una%20mesa"
+   class="whatsapp"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contactar por WhatsApp">
+
+    <svg viewBox="0 0 32 32" width="35" height="35">
+        <path d="M16 3a12 12 0 0 0-10.4 18L4 28l7-1.8A12 12 0 1 0 16 3Z"
+              fill="none" stroke="white" stroke-width="2"/>
+        <path d="M11 9c-2 0-3 3-1 6 2 4 6 7 10 7 3 0 4-3 3-4l-4-2-2 2c-3-1-4-3-5-5l1-2-2-2Z"
+              fill="white"/>
+    </svg>
+
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+
+/* Diseño general de la página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+/* Cabecera del restaurante */
+header {
+    background: linear-gradient(135deg, #292018, #121212);
+    text-align: center;
+    padding: 100px 20px;
+    border-bottom: 3px solid #d4af37;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 6vw, 55px);
+    color: #d4af37;
+    margin: 0;
+}
+
+header p {
+    font-size: 22px;
+    color: #eeeeee;
+}
+
+/* Apartados de la página */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+h2 {
+    color: #d4af37;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Diseño de la carta */
+section:nth-of-type(2) p {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-left: 4px solid #d4af37;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+section:nth-of-type(2) p:hover {
+    background-color: #333333;
+    transform: scale(1.02);
+}
+
+/* Pie de página */
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #d4af37;
+    border-top: 1px solid #d4af37;
+}
+
+
+/* Fotografía de portada */
+header {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("imagenes/portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Desplazamiento suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Menú de navegación */
+nav {
+    background-color: #080808;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #d4af37;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.enlaces a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.enlaces a:hover {
+    color: #d4af37;
+}
+
+/* Botón de la portada */
+.boton {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #121212;
+    padding: 16px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #f5d76e;
+    transform: scale(1.05);
+}
+
+/* Espacio para el menú fijo */
+section, header {
+    scroll-margin-top: 120px;
+}
+
+/* Carta profesional */
+#carta {
+    max-width: 1200px;
+}
+
+/* Eliminar el estilo antiguo de la carta */
+#carta p,
+#carta p:hover {
+    background: transparent;
+    border: none;
+    padding: 0;
+    transform: none;
+}
+
+/* Distribución de los platos */
+.platos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* Tarjetas individuales */
+.plato {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333333;
+    transition: 0.3s;
+}
+
+.plato:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Fotografías */
+.plato img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Información de los platos */
+.informacion {
+    padding: 25px;
+}
+
+.informacion h3 {
+    color: #d4af37;
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.informacion p {
+    color: #cccccc;
+    font-size: 16px;
+}
+
+.precio {
+    display: block;
+    color: #d4af37;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Formulario de reservas */
+#formulario-reserva {
+    max-width: 550px;
+    margin: 30px auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #d4af37;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#formulario-reserva label {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+#formulario-reserva input,
+#formulario-reserva select {
+    width: 100%;
+    padding: 14px;
+    background-color: #121212;
+    color: white;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    font-size: 16px;
+    color-scheme: dark;
+}
+
+#formulario-reserva button {
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+#mensaje-reserva {
+    color: #d4af37;
+    text-align: center;
+}
+
+/* Botón flotante de WhatsApp */
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    z-index: 2000;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    background-color: #128C7E;
+    transform: scale(1.12);
+}
+
+/* Mapa del restaurante */
+.mapa {
+    margin-top: 30px;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    display: block;
+}
